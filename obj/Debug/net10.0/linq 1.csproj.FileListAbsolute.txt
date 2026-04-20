@@ -1,0 +1,15 @@
+C:\Users\ahmed\Desktop\linq 1\bin\Debug\net10.0\linq 1.exe
+C:\Users\ahmed\Desktop\linq 1\bin\Debug\net10.0\linq 1.deps.json
+C:\Users\ahmed\Desktop\linq 1\bin\Debug\net10.0\linq 1.runtimeconfig.json
+C:\Users\ahmed\Desktop\linq 1\bin\Debug\net10.0\linq 1.dll
+C:\Users\ahmed\Desktop\linq 1\bin\Debug\net10.0\linq 1.pdb
+C:\Users\ahmed\Desktop\linq 1\obj\Debug\net10.0\linq 1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ahmed\Desktop\linq 1\obj\Debug\net10.0\linq 1.AssemblyInfoInputs.cache
+C:\Users\ahmed\Desktop\linq 1\obj\Debug\net10.0\linq 1.AssemblyInfo.cs
+C:\Users\ahmed\Desktop\linq 1\obj\Debug\net10.0\linq 1.csproj.CoreCompileInputs.cache
+C:\Users\ahmed\Desktop\linq 1\obj\Debug\net10.0\linq 1.dll
+C:\Users\ahmed\Desktop\linq 1\obj\Debug\net10.0\refint\linq 1.dll
+C:\Users\ahmed\Desktop\linq 1\obj\Debug\net10.0\linq 1.pdb
+C:\Users\ahmed\Desktop\linq 1\obj\Debug\net10.0\linq 1.genruntimeconfig.cache
+C:\Users\ahmed\Desktop\linq 1\obj\Debug\net10.0\ref\linq 1.dll
+C:\Users\ahmed\Desktop\linq 1\obj\Debug\net10.0\linq 1.sourcelink.json
